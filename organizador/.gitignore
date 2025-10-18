@@ -1,0 +1,24 @@
+# Ignorar credenciais e tokens
+client_secret*.json
+credentials.json
+token.json
+
+# Ignorar ambiente virtual
+.venv/
+venv/
+
+# Ignorar cache e temporários
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignorar scripts e arquivos não necessários
+monitor_script.py
+organizadorEmail.py
+flaskorganizadorEmail.py
+index.html
+pyvenv.cfg
+
+# Ignorar pastas de IDE
+.idea/
